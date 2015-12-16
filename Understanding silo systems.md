@@ -40,6 +40,8 @@ Let's assume we are running a silo system in client mode (w/o an underlying serv
 
 I consider `SS1@N4` as the *driver*, i.e., this silo system uploads initial data, defines some workflow to be executed on the distributed data, and finally collects some results.
 
+**Note** In terms of *master*/*slave* or *driver*/*worker*, a silo system acting as a server may be understood as a slave or worker serving silos. From the client perspective, a silo system may be understood as a master or driver defining the to be processed workflow.
+
 ***
 
 **Question** How are various drivers handled?
