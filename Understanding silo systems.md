@@ -44,6 +44,8 @@ I consider `SS1@N4` as the *driver*, i.e., this silo system uploads initial data
 
 **Question** How are various drivers handled?
 
+Is there a notion of a silo ownership?
+
 ***
 
 So, let's upload some initial data sets: `SS1@N4 -- {D1} --> {}SS+1@N1` yielding
@@ -59,7 +61,7 @@ So, let's upload some initial data sets: `SS1@N4 -- {D1} --> {}SS+1@N1` yielding
 
 In order to upload some data, say, in order to create the first silo, how does `SS1@N4` know *where* to send the data to? Where does it get this information from, say, how does it know which `SS+` exists?
 
-With this question I also want to scrutinise the term "system". In this scenario, re server mode, we have two systems at `N1`, one at `N2`, and one at `N3`. So we have a network of systems. From a user perspective, shouldn't there in turn be a something like a "system of systems", such that a user just posts the data sets to this overall system which in turn takes care distributing and tracking the silos. In this respect, is "silo system" the right name for a system w/o an underlying server, say, the right name for a driver? How are various drivers handled?
+With this question I also want to scrutinise the term "system". In this scenario, re server mode, we have two systems at `N1`, one at `N2`, and one at `N3`. So we have a network of systems. From a user perspective, shouldn't there in turn be a something like a "system of systems", such that a user *just* posts the data sets to this overall system which in turn takes care of distributing and tracking the respective silos. In this respect, is "silo system" the right name for a system w/o an underlying server, say, the right name for a driver?
 
 ***
 
