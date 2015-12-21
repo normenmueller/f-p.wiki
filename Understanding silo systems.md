@@ -69,17 +69,21 @@ With this question I also want to scrutinise the term "system". In this scenario
 
 ***
 
-**Question** Silo system in server and client mode at once?
+**Question** Does it make sense to have a silo system running in dual mode?
 
-Can a silo system be fired up in server mode *and* in client mode at the same time? That is, hosting silos (on the underlying server) and executing workflows on those? Clearly, I do not refer to a setup like 
+A silo system can be fired up either in client mode or in dual mode. The latter is a silo system running in server mode *and* in client mode at the same time. Currently, there is no dedicated option to run a silo system in server mode[^2] only. 
+
+Thus, a silo system running in dual mode may host silos (on the underlying server) and define and execute workflows on those and remotes. So, in case there are no more silo systems running in server mode, the client would interact just with itself. Does that make sense?
+
+Clearly, I do not refer to a setup like 
 
 ```
 {}@SS+1@N1
     SS1@N1
 ```
 
-This is a setup with *two* silo systems on the same machine. 
+This is a setup with *two* silo systems on the same machine. I refer to *one* silo system running in dual mode. 
 
-I refer to *one* silo system acting as both a server and a client. So, in case there are no more silo systems in server mode,  the client would interact with itself. 
+[^2]: By "server mode" I refer to *not* having the ability to interact with such a silo system via method calls (e.g. `system.aMethod()`) but via the network layer only. A silo system in server mode blocks until shutdown via a dedicated network message. 
 
 ***
