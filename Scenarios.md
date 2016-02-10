@@ -9,8 +9,8 @@ __Description__: A user wants to keep data in a main node but always to have a b
   
 __Situation__:
   
-1. Client creates a new Silo. Sends to all the recipients (main and backup node) the function that generates or fetches the data, that is, the initial function. Along this function a failure handler is also sent, which sets the policy to deal with failures on the node that applies the transformation.
-2. Client node applies some transformation over the data. Every time a transformation is applied, it's sent to each recipient. If a transformation is not confirmed (because of any kind of error), send it again with the ACK-RETRY protocol until it succeeds.
+1. Client creates a new Silo. Sends to all the recipients (main and backup node) the function that generates or fetches the data (the initial function). Along this function a failure handler is also sent, which specifies how to deal with failures on the node storing data.
+2. Client node defines a transformation over the data. Every time a transformation is applied, it's sent to each recipient. If a transformation is not confirmed (because of any kind of error), send it again with the ACK-RETRY protocol until it succeeds.
 3. Let's say 100 is the limit of tries (which the user should specify) and that past 100 tries there is no confirmation from node #1. Then the client:
     * Stops contacting node #1 as it's unable to process any message
     * Marks node #2 as the main node (single source of truth) from that moment on
