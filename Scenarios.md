@@ -1,6 +1,6 @@
 *In the explanation of these scenarios, I make a strong assumption: there's at least one client available always and it's always connected to the network. Indeed this is not always the case but it helps to simplify the situations and start to build the framework based on basic primitives. Assuming the counterpart of this statement will lead to a different implementation and a more complex design.*
 
-All the messages exchanged by the nodes use the **ACK-RETRY** protocol specified [[here|some-thoughts-on-the-f-p-model]].
+All the messages exchanged by the nodes use the **ACK-RETRY** protocol specified [[here|some-thoughts-on-the-design]].
   
 ## Scenario number 1
 __Basic components__: client, node #1 and node #2 behaving as a backup node.
