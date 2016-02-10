@@ -127,7 +127,7 @@ Besides, as it is handy to provide a default for the weights, heuristics could b
   
 \* *Remember that the recollection of data and statistics may be relative to a time variable.*
 #### Application of transformations
-For large data collections, it is recommendable to reduce the times we go through all the elements to apply transformations. Say we have to apply two map operations in a row. If some node is requested to apply them, it would be useful to compose them into a singular transformation, hence avoiding the need to go through all the elements twice, each time for each transformation. This is possible when the transformation has the same type: `map` and `map`, `flatMap` and `flatMap`, etc.
+For large data collections, it is recommendable to reduce the times we go through all the elements to apply transformations. Say we have to apply two map operations in a row. If some node is requested to apply them, it would be useful to compose them into a singular transformation, hence avoiding the need to go through all the elements twice, each time for each transformation.
   
 #### Decision of the reincorporation of a given node
 Imagine that a node is failing constantly, which could damage the efficiency and expected behavior of the system. A new mechanism to control the reincorporation of nodes once they have failed is desirable. Should a node has failed more than 10 times (let's name it the failure threshold), a client could reject its reincorporation and rely completely on the backup server. This is a handy feature since a node that has already failed several time has a high probability to fail again.
